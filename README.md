@@ -127,4 +127,4 @@ Python Developer | Computer Engineering Student
 If you found this project helpful, please consider giving it a ⭐ on GitHub.
 ## 📸 Output Screenshot
 
-![Program Output](screenshots/output.png)
+![Program Output](output.png)
